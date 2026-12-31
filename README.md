@@ -5,7 +5,7 @@
 </p>
 
 # Company Background
-Established in 2018, FuturTech is a global e-commerce retailer specializing in electronic devices, including laptops, gaming monitors, and accessories. Serving students, working professionals, and gamers across 191 countries, the company offers premium products at competitive prices in an increasingly competitive electronics market.
+Established in 2018, FuturTech is a global e-commerce retailer specializing in electronic devices including laptops, gaming monitors, and accessories. Serving students, working professionals, and gamers across 191 countries, the company offers premium products at competitive prices in an increasingly competitive electronics market.
 
 This analysis evaluates FuturTech’s sales performance from 2019 to 2022 using 108,000 records from 88,000 unique customers. It aims to identify key sales drivers and opportunities to sustain revenue growth after the pandemic. The analysis focuses on four areas:
 - **Overall Sales Trends**: Analyze Year-over-Year (YoY), Quarterly, and Month-over-Month performance to identify growth patterns and seasonality using total revenue, average order value (AOV) and number of sales. 
@@ -15,23 +15,6 @@ This analysis evaluates FuturTech’s sales performance from 2019 to 2022 using 
 
 # Executive Summary 
 <h2 align="center">Sales Revenue Analysis (2019-2022)</h2>
-
-<table align="center" width="90%">
-  <tr>
-    <td align="center" width="500">
-      <h3>💰 Total Revenue</h3>
-      <h2>$28.12M</h2>
-    </td>
-    <td align="center" width="500">
-      <h3>🛒 Average Order Value</h3>
-      <h2>$260</h2>
-    </td>
-    <td align="center" width="500">
-      <h3>📦 Total Orders</h3>
-      <h2>108,124</h2>
-    </td>
-  </tr>
-</table>
 
 
 <p align="center">
@@ -75,7 +58,8 @@ This analysis evaluates FuturTech’s sales performance from 2019 to 2022 using 
 
 ## Product Performance 
 <p align="center">
-  <img src="images/product_pareto.png" alt="Product Pareto Chart" width="1000">
+  <img src="images/product_treemap.png" alt="Product Treemap" width="49%">
+  <img src="images/product_pivot.png" alt="Product Pivot Table" width="49%">
 </p>
 
 - **Revenue Concentration**: The top three products are ASUS 27-inch 4K Gaming Monitor, Apple AirPods, and MacBook Air, generating approximately 80% of total revenue, highlighting FuturTech’s reliance on a limited product portfolio.

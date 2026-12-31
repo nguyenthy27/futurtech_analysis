@@ -58,8 +58,8 @@ This analysis evaluates FuturTech’s sales performance from 2019 to 2022 using 
 
 ## Product Performance 
 <p align="center">
-  <img src="images/product_treemap.png" alt="Product Treemap" width="49%">
-  <img src="images/product_pivot.png" alt="Product Pivot Table" width="49%">
+  <img src="images/product_pivot.png" alt="Product Pivot Table" width="50%">
+ <img src="images/product_treemap.png" alt="Product Treemap" width="45%">
 </p>
 
 - **Revenue Concentration**: The top three products are ASUS 27-inch 4K Gaming Monitor, Apple AirPods, and MacBook Air, generating approximately 80% of total revenue, highlighting FuturTech’s reliance on a limited product portfolio.

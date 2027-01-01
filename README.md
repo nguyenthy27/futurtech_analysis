@@ -70,7 +70,7 @@ This analysis evaluates FuturTech’s sales performance from 2019 to 2022 using 
 
 ## Regional Performance 
 <h3 align="center">
-  12 Countries Account for 80% of Total Sales, with the US Alone Contributing 47%
+  12 Countries Account for 80% of Total Sales, with US Alone Contributing 47%
 </h3>
 
 <p align="center">

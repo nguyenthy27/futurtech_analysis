@@ -24,16 +24,10 @@ This analysis evaluates FuturTech’s sales performance from 2019 to 2022 using 
 
 # Insight Deep-Dive 
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="50%">
-   <img src="images/sales_trend.png" width="100%">
-    </td>
-    <td align="center" valign="top" width="50%">
-   <img src="images/YoY_heatmap" width="100%">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="images/heatmap.png" width=45%">
+  <img src="images/average_mom_growth.png" width="45%">
+</p>
 
 
 ## Sale Performance 

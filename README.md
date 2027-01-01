@@ -86,10 +86,7 @@ This analysis evaluates FuturTech’s sales performance from 2019 to 2022 using 
 <table>
   <tr>
     <td align="center">
-      <strong>Non-Loyalty Customers Generate Higher Sales Revenue Overall.
-       Loyalty Customers Generate More Revenue in Recent Year</strong>
-   <br>
-      <img src="images/loyalty_sales_trend.png" width="100%">
+   <br> <img src="images/loyalty_sales_trend.png" width="100%">
     </td>
     <td align="center">
       <strong>Loyalty AOV Trend</strong><br>

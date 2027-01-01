@@ -1,7 +1,7 @@
 # <p align="center"> E-COMMERCE PERFORMANCE ANALYSIS </p>
 
 <p align="center">
- <img src="Futur Tech.png" width="100%" height="200">
+ <img src="images/FuturTech.png" width="100%" height="300" >
 </p>
 
 # Company Background

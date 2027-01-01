@@ -86,11 +86,10 @@ This analysis evaluates FuturTech’s sales performance from 2019 to 2022 using 
 <table>
   <tr>
     <td align="center">
-   <br> <img src="images/loyalty_sales_trend.png" width="100%">
+      <img src="images/loyalty_sales_trend.png" width="100%">
     </td>
     <td align="center">
-      <strong>Loyalty AOV Trend</strong><br>
-      <img src="images/loyalty_aov_trends.png" width="100%">
+      <img src="images/loyalty_aov.png" width="100%">
     </td>
   </tr>
 </table>

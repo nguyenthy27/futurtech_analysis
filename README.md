@@ -69,6 +69,14 @@ This analysis evaluates FuturTech’s sales performance from 2019 to 2022 using 
 - **Refund Risk**: MacBook Air and ThinkPad recorded refund rates of 11% and 12%, respectively, with approximately $1M in combined refund value, highlighting the need to investigate refund reasons and potential product quality issues.
 
 ## Regional Performance 
+<h3 align="center">
+  12 Countries Account for 80% of Total Sales, with the US Alone Contributing 47%
+</h3>
+
+<p align="center">
+  <img src="images/region.png" alt="Product Pivot Table" width="100%">
+</p>
+
 - **Revenue Concentration**: North America leads with $14M (52% of revenue), followed by EMEA at 29% with both regions accounting for 80% of total sales
 - **APAC Has High-Value Customers**: APAC has the highest AOV ($279),while Japan and India customers spend $130 and $36 more per order, respectively than US customers.
 - **LATAM is Underperforming**: The region ranks lowest across all sales metrics, presenting an opportunity for localized marketing, market research and competitive pricing to drive growth. 
